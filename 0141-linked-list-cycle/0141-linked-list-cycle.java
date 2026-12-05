@@ -14,10 +14,10 @@ public class Solution {
         if(head == null || head.next == null){
             return false;
         }
-        ListNode slow= head, fast= head;
-        while(slow != null && fast != null && fast.next != null){
-            slow= slow.next;
-            fast= fast.next.next;
+        ListNode slow= head,fast = head;
+        while(fast != null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
             if(slow == fast){
                 return true;
             }
