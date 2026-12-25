@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0877-stone-game) |
+| [1470-shuffle-the-array](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/1470-shuffle-the-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
