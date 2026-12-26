@@ -150,11 +150,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0100-same-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0100-same-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -164,8 +166,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0100-same-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Stack
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 <!---LeetCode Topics End-->
