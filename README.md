@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0258-add-digits) |
+| [3894-traffic-signal-color](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/0125-valid-palindrome) |
+| [3894-traffic-signal-color](https://github.com/kratirajput807-oss/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
